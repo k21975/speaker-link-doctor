@@ -1,0 +1,12 @@
+{
+  // speakerlinkdoctor.app: the files in site/, nothing else. Publish with `npx wrangler deploy`.
+  "name": "speakerlinkdoctor",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./site", "not_found_handling": "404-page" },
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "speakerlinkdoctor.app", "custom_domain": true },
+    { "pattern": "www.speakerlinkdoctor.app", "custom_domain": true }
+  ]
+}
